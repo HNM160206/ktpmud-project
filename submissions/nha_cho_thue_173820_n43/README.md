@@ -66,10 +66,10 @@ npm run dev:frontend
 | Tuần | Mục tiêu | Đầu việc chính | Phụ trách (MSSV) | Tiêu chí hoàn thành | Trạng thái |
 |:---:|---|---|---|---|:---:|
 | 11 | Hoàn thiện & rà soát nghiệp vụ | Rà soát đầy đủ FR01–FR32, bổ sung validate biên và xử lý lỗi API/UI | 202414351 | 100% chức năng chạy ổn định không lỗi console | ✅ |
-| 12 | Kiểm thử tự động | Viết test API (auth, phân quyền 403, ràng buộc xóa phòng/người thuê, tính hóa đơn) | 202414266 | Toàn bộ test case pass, độ phủ luồng chính đạt yêu cầu | 🚧 |
+| 12 | Kiểm thử tự động | Viết test API (auth, phân quyền 403, ràng buộc xóa phòng/người thuê, tính hóa đơn) | 202414266 | Toàn bộ test case pass, độ phủ luồng chính đạt yêu cầu | ✅ |
 | 13 | Nâng cao báo cáo & xuất dữ liệu | Bổ sung xuất bảng thống kê doanh thu/công nợ (Excel/CSV), tối ưu truy vấn dashboard | 202414351 | Xuất file đúng số liệu, thời gian tải dashboard ≤ 2s | ⬜ |
-| 14 | Kiểm thử hiệu năng & bảo mật | Đo tải NFR01–NFR08 với dữ liệu lớn, kiểm tra băm mật khẩu và phân quyền (NFR09–NFR10) | 202414266 | Đạt chỉ tiêu phản hồi API và không rò rỉ quyền truy cập | ⬜ |
-| 15 | Đóng gói, triển khai & báo cáo | Hoàn thiện bản triển khai, quay video demo, chụp ảnh màn hình và hoàn tất báo cáo cuối kỳ | 202414351, 202414266 | Có bản demo chạy online, tài liệu và slide bảo vệ đầy đủ | ⬜ |
+| 14 | Kiểm thử hiệu năng & bảo mật | Đo tải NFR01–NFR08 với dữ liệu lớn, kiểm tra băm mật khẩu và phân quyền (NFR09–NFR10) | 202414266 | Đạt chỉ tiêu phản hồi API và không rò rỉ quyền truy cập | ✅ |
+| 15 | Đóng gói, triển khai & báo cáo | Hoàn thiện bản triển khai, quay video demo, chụp ảnh màn hình và hoàn tất báo cáo cuối kỳ | 202414351, 202414266 | Có bản demo chạy online, tài liệu và slide bảo vệ đầy đủ | 🚧 |
 
 ## 6. Nhóm & tuân thủ
 - Mã nhóm: n43 · Thành viên: 202414266 – FE, BA. 202414351 – BE, Database.
