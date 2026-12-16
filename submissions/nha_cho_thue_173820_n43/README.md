@@ -11,7 +11,7 @@
   2. **Quản lý Phòng, Người thuê & Hợp đồng bản Word (FR05–FR16):** Quản lý 3 trạng thái phòng (*Phòng trống, Đang cho thuê, Đang sửa chữa*) tự động đồng bộ theo hợp đồng; xem hợp đồng định dạng văn bản Word (`.doc`), in ấn và **cập nhật, gia hạn, thanh lý trực tiếp trên bản Word**.
   3. **Quản lý Điện nước, Phí dịch vụ, Hóa đơn & Thanh toán (FR17–FR24):** Thiết lập đơn giá điện/nước và dịch vụ (theo phòng/đầu người), ghi chỉ số công tơ hàng kỳ, tự động tổng hợp xuất hóa đơn, xác nhận thanh toán (toàn bộ hoặc từng đợt) và theo dõi công nợ.
   4. **Báo cáo sự cố, Thông báo & Thống kê (FR25–FR32):** Người thuê gửi sự cố, chủ nhà cập nhật tiến độ xử lý kèm thông báo tự động; Dashboard biểu đồ doanh thu, tỷ lệ lấp đầy phòng, công nợ và hợp đồng sắp hết hạn.
-- **Demo:**  · **Ảnh chụp:** 
+- **Demo: https://drive.google.com/drive/folders/1V6-BtQ78VNJ3a-eOSeMaeuRcSebWwPd4**   · **Ảnh chụp: https://drive.google.com/drive/folders/1mNFPJu4i41pEg9fjhjd6TIpj1D6W3Ss0?usp=sharing** 
 
 ## 2. Phạm vi MVP
 | Trạng thái | Nội dung |
