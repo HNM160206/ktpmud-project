@@ -1148,11 +1148,11 @@ export async function handleLocalApi(path, { method = 'GET', body = {}, params: 
   if (method === 'PUT' && (m = matchRoute('/incidents/:id', pathname))) {
     requireAdmin();
     const id = Number(m.id);
+    const resolvedAt = body.status === 'resolved' ? new Date().toISOString() : null;
     const inc = (await db.query(
-      `UPDATE incidents SET status = $1, admin_note = $2, updated_at = NOW(),
-              resolved_at = CASE WHEN $1 = 'resolved' THEN NOW() ELSE NULL END
-       WHERE id = $3 RETURNING *`,
-      [body.status, str(body.admin_note), id],
+      `UPDATE incidents SET status = $1, admin_note = $2, updated_at = NOW(), resolved_at = $3
+       WHERE id = $4 RETURNING *`,
+      [body.status, str(body.admin_note), resolvedAt, id],
     )).rows[0];
     await notifyUser(db, inc.reported_by, { title: `Cập nhật sự cố "${inc.title}"`, message: inc.admin_note || null, type: 'incident', link: '/incidents' });
     return (await db.query(`${INCIDENT_SELECT} WHERE i.id = $1`, [id])).rows[0];

@@ -71,11 +71,11 @@ r.post('/', tenantOnly, async (req, res) => {
 r.put('/:id', adminOnly, async (req, res) => {
   const id = Number(req.params.id);
   const status = oneOf(req.body?.status, Object.keys(STATUS_LABEL), 'Trạng thái');
+  const resolvedAt = status === 'resolved' ? new Date().toISOString() : null;
   const { rows } = await query(
-    `UPDATE incidents SET status = $1, admin_note = $2, updated_at = NOW(),
-            resolved_at = CASE WHEN $1 = 'resolved' THEN NOW() ELSE NULL END
-     WHERE id = $3 RETURNING *`,
-    [status, str(req.body?.admin_note), id],
+    `UPDATE incidents SET status = $1, admin_note = $2, updated_at = NOW(), resolved_at = $3
+     WHERE id = $4 RETURNING *`,
+    [status, str(req.body?.admin_note), resolvedAt, id],
   );
   const inc = rows[0];
   if (!inc) throw new HttpError(404, 'Không tìm thấy sự cố');
