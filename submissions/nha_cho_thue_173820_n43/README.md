@@ -52,7 +52,10 @@ npm run dev:backend
 npm run dev:frontend
 ```
 *(Hoặc đóng gói và chạy 1 cổng duy nhất tại `http://localhost:5000` bằng lệnh `npm run build && npm start`; đặt lại dữ liệu mẫu bằng `npm run db:reset`.)*
-
+**Kiểm thử tự động:**
+```bash
+npm --prefix backend test
+```
 **Dữ liệu / tài khoản mẫu (synthetic):** Hệ thống tự khởi tạo dữ liệu giả lập Nhà 57 Giảng Võ gồm 14 phòng (`P101`–`P402`), 11 người thuê, 10 hợp đồng đang hiệu lực + 1 hợp đồng lịch sử, 3 kỳ điện nước, hóa đơn, giao dịch thanh toán và sự cố.
 - Chủ nhà / Quản lý: `admin` / `admin123`
 - Người thuê: `tenant01` .. `tenant10` / `123456`
