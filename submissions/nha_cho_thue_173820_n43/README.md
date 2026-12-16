@@ -52,6 +52,7 @@ npm run dev:backend
 npm run dev:frontend
 ```
 *(Hoặc đóng gói và chạy 1 cổng duy nhất tại `http://localhost:5000` bằng lệnh `npm run build && npm start`; đặt lại dữ liệu mẫu bằng `npm run db:reset`.)*
+
 **Kiểm thử tự động:**
 ```bash
 npm --prefix backend test
