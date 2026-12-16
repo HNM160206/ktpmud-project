@@ -17,7 +17,13 @@ export let dbMode = 'unknown';
 export async function initDb() {
   if (process.env.DATABASE_URL) {
     pg.types.setTypeParser(DATE_OID, (v) => v); // giữ DATE dạng 'YYYY-MM-DD'
-    const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 10 });
+    const needsSsl = process.env.PGSSL === 'true'
+      || /[?&]sslmode=require|\.render\.com|neon\.tech|supabase\.co/i.test(process.env.DATABASE_URL);
+    const pool = new pg.Pool({
+      connectionString: process.env.DATABASE_URL,
+      max: 10,
+      ssl: needsSsl ? { rejectUnauthorized: false } : false,
+    });
     impl = {
       query: (text, params) => pool.query(text, params),
       exec: (sql) => pool.query(sql),
