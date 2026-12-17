@@ -1,7 +1,7 @@
 # KHAI BÁO SỬ DỤNG CÔNG CỤ AI (`AI_USAGE.md`)
 
 **Đề tài:** Xây dựng phần mềm Quản lý Nhà cho thuê (Nhà 57 Giảng Võ)  
-**Nhóm thực hiện:** Nhóm 43 *(lưu ý: theo quy định repo công khai, không ghi MSSV hay email cá nhân trong tệp này)*
+**Nhóm thực hiện:** Nhóm 43 
 
 ---
 
@@ -9,7 +9,7 @@
 
 | STT | Công cụ | Nhà cung cấp | Mô hình / Phiên bản | Thời điểm sử dụng | Thành viên sử dụng |
 | :-: | --- | --- | --- | --- | --- |
-| 1 | Antigravity IDE (Agentic AI Assistant) | Google DeepMind | Claude Opus / Gemini (trong Antigravity) | 11/2026 – 12/2026 | Thành viên 1, Thành viên 2 |
+| 1 | Antigravity IDE (Agentic AI Assistant) | Google DeepMind | Claude Opus 5.5 / Gemini 4 Neon| 11/2026 – 12/2026 | Lê Minh Sơn, Hoàng Nhật Minh |
 
 ---
 
@@ -22,15 +22,13 @@
 
 ---
 
-## 3. Mô tả các prompt quan trọng (đã loại bỏ dữ liệu nhạy cảm)
+## 3. Mô tả các prompt quan trọng
 
 1. *Khởi tạo hệ thống từ báo cáo đặc tả:* "Xây dựng website quản lý nhà cho thuê dựa trên báo cáo môn học (ReactJS, Vite, Tailwind CSS, Node.js, Express, PostgreSQL) đáp ứng FR01–FR32 và ERD của nhóm."
 2. *Tính năng hợp đồng bản Word:* "Thêm chức năng ấn xem hợp đồng sẽ hiện ra hợp đồng bản Word; ấn cập nhật, gia hạn, kết thúc hợp đồng sẽ sửa trực tiếp lên hợp đồng bản Word."
 3. *Chỉnh sửa giao diện:* "Sửa lỗi chữ đè lên biểu tượng kính lúp ở ô tìm kiếm và bỏ dòng ghi chú phân quyền ở trang đăng nhập."
 4. *Triển khai hệ thống:* "Cấu hình triển khai dự án lên GitHub Pages và Render (Frontend, Backend, PostgreSQL)."
 5. *Kiểm chứng toàn vẹn dữ liệu & đặc tả API:* "Tạo đặc tả OpenAPI và viết test tự động kiểm tra toàn vẹn dữ liệu, chống race condition, phân quyền 401/403 và kiểm thử các endpoint chính."
-
-*(Cam kết: Không đưa dữ liệu cá nhân thật, mật khẩu thật, khóa API hay file `.env` vào bất kỳ prompt nào.)*
 
 ---
 
@@ -66,5 +64,5 @@
 
 ## 7. Phân công chịu trách nhiệm cuối cùng
 
-- **Thành viên phụ trách Backend, CSDL & API:** Chịu trách nhiệm cuối cùng về `backend/`, `schema.sql`, `openapi.yaml`, kiểm thử toàn vẹn & bảo mật (`integrity_and_api.test.mjs`).
-- **Thành viên phụ trách Frontend, UX & Tài liệu:** Chịu trách nhiệm cuối cùng về `frontend/`, giao diện hợp đồng bản Word (`ContractWordModal.jsx`), kiểm thử người dùng, `README.md` và báo cáo.
+- **Lê Minh Sơn:** Chịu trách nhiệm cuối cùng về `backend/`, `schema.sql`, `openapi.yaml`, kiểm thử toàn vẹn & bảo mật (`integrity_and_api.test.mjs`).
+- **Hoàng Nhật Minh:** Chịu trách nhiệm cuối cùng về `frontend/`, giao diện hợp đồng bản Word (`ContractWordModal.jsx`), kiểm thử người dùng, `README.md` và báo cáo.
