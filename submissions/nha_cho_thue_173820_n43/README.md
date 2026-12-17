@@ -17,7 +17,7 @@
 | Trạng thái | Nội dung |
 |---|---|
 | ✅ Đã làm | Đăng nhập, đăng xuất, đổi mật khẩu, quản lý tài khoản & phân quyền; CRUD phòng, người thuê (lưu lịch sử khi chuyển đi); Lập/xem/cập nhật/gia hạn/thanh lý hợp đồng trực tiếp trên bản Word & tải file `.doc`; Thiết lập đơn giá & phí dịch vụ; Bảng ghi chỉ số điện nước; Xuất hóa đơn hàng kỳ, in hóa đơn, xác nhận thanh toán & lịch sử giao dịch; Báo cáo sự cố & thông báo tự động; Tìm kiếm, lọc dữ liệu và Dashboard thống kê biểu đồ. |
-| 🚧 Đang làm | Kiểm thử tự động (unit/integration test) cho API và hoàn thiện tài liệu kiểm thử nghiệm thu. |
+| ✅ Đã làm | Kiểm thử tự động (unit/integration test) cho API và hoàn thiện tài liệu kiểm thử nghiệm thu. |
 | ⬜ Chưa làm | Xuất báo cáo doanh thu/công nợ ra file Excel/PDF; nhắc hạn thanh toán và sắp hết hạn hợp đồng tự động qua email/Zalo. |
 | 🚫 Ngoài phạm vi | Quản lý chuỗi nhiều tòa nhà phức tạp, kế toán doanh nghiệp chuyên sâu, tích hợp cổng thanh toán trực tuyến bên thứ ba (VNPay/MoMo). |
 
@@ -73,9 +73,9 @@ npm --prefix backend test
 | 12 | Kiểm thử tự động | Viết test API (auth, phân quyền 403, ràng buộc xóa phòng/người thuê, tính hóa đơn) | 202414266 | Toàn bộ test case pass, độ phủ luồng chính đạt yêu cầu | ✅ |
 | 13 | Nâng cao báo cáo & xuất dữ liệu | Bổ sung xuất bảng thống kê doanh thu/công nợ (Excel/CSV), tối ưu truy vấn dashboard | 202414351 | Xuất file đúng số liệu, thời gian tải dashboard ≤ 2s | ⬜ |
 | 14 | Kiểm thử hiệu năng & bảo mật | Đo tải NFR01–NFR08 với dữ liệu lớn, kiểm tra băm mật khẩu và phân quyền (NFR09–NFR10) | 202414266 | Đạt chỉ tiêu phản hồi API và không rò rỉ quyền truy cập | ✅ |
-| 15 | Đóng gói, triển khai & báo cáo | Hoàn thiện bản triển khai, quay video demo, chụp ảnh màn hình và hoàn tất báo cáo cuối kỳ | 202414351, 202414266 | Có bản demo chạy online, tài liệu và slide bảo vệ đầy đủ | 🚧 |
+| 15 | Đóng gói, triển khai & báo cáo | Hoàn thiện bản triển khai, quay video demo, chụp ảnh màn hình và hoàn tất báo cáo cuối kỳ | 202414351, 202414266 | Có bản demo chạy online, tài liệu và slide bảo vệ đầy đủ | ✅ |
 
 ## 6. Nhóm & tuân thủ
 - Mã nhóm: n43 · Thành viên: 202414266 – FE, BA. 202414351 – BE, Database.
 - ✅ Zero PII/PHI: toàn bộ dữ liệu là synthetic.
-- Công cụ AI đã dùng & phạm vi: Sử dụng trợ lý AI hỗ trợ sinh khung mã nguồn frontend/backend, tối ưu giao diện Tailwind CSS và soạn thảo tài liệu; nhóm tự rà soát, kiểm thử và điều chỉnh logic nghiệp vụ theo đặc tả môn học.
+- Công cụ AI đã dùng & phạm vi: Xem trong `AI_USAGE.md`
