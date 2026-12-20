@@ -9,7 +9,7 @@
 
 | STT | Công cụ | Nhà cung cấp | Mô hình / Phiên bản | Thời điểm sử dụng | Thành viên sử dụng |
 | :-: | --- | --- | --- | --- | --- |
-| 1 | Antigravity IDE (Agentic AI Assistant) | Google DeepMind | Claude Opus 5.5 / Gemini 4 Neon| 11/2026 – 12/2026 | Lê Minh Sơn, Hoàng Nhật Minh |
+| 1 | Antigravity IDE (Agentic AI Assistant) | Google DeepMind | Claude Opus 5.5 / Gemini 4 Neon | 11/2026 – 12/2026 | 173820_n43_tv1, 173820_n43_tv2 |
 
 ---
 
@@ -64,5 +64,5 @@
 
 ## 7. Phân công chịu trách nhiệm cuối cùng
 
-- **Lê Minh Sơn:** Chịu trách nhiệm cuối cùng về `backend/`, `schema.sql`, `openapi.yaml`, kiểm thử toàn vẹn & bảo mật (`integrity_and_api.test.mjs`).
-- **Hoàng Nhật Minh:** Chịu trách nhiệm cuối cùng về `frontend/`, giao diện hợp đồng bản Word (`ContractWordModal.jsx`), kiểm thử người dùng, `README.md` và báo cáo.
+- **173820_n43_tv2 (Backend & Database):** Chịu trách nhiệm cuối cùng về `backend/`, `schema.sql`, `openapi.yaml`, kiểm thử toàn vẹn & bảo mật (`integrity_and_api.test.mjs`).
+- **173820_n43_tv1 (Frontend & BA):** Chịu trách nhiệm cuối cùng về `frontend/`, giao diện hợp đồng bản Word (`ContractWordModal.jsx`), kiểm thử người dùng, `README.md` và báo cáo.
