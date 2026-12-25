@@ -1,13 +1,5 @@
 # Báo Cáo Review Chéo — Nhóm `173820_n43` đánh giá Nhóm `N62`
 
-> **LƯU Ý QUAN TRỌNG KHI CẬP NHẬT:**
-> Sau khi giảng viên phản hồi và phân công nhóm review chéo cho **Nhóm 49** (ví dụ: nhóm `N15`):
-> 1. Sao chép / di chuyển file này ra đúng đường dẫn yêu cầu của đề bài: `report/ReviewCheo_N<mã_nhóm>.md` (ví dụ `report/ReviewCheo_N15.md` nằm trực tiếp trong `report/`).
-> 2. Thay toàn bộ `Nxx` bằng mã nhóm được phân công và điền đầy đủ nhận xét thực tế dựa trên PR của nhóm bạn review.
-> 3. **Không ghi** họ tên thật, MSSV, email cá nhân hay điểm số trong báo cáo review chéo.
-
----
-
 ## Thông tin chung
 
 - **Nhóm thực hiện review:** `173820_n43` (`173820_n43_tv1`, `173820_n43_tv2`)
@@ -136,6 +128,6 @@ Nhóm N62 đã xây dựng được một sản phẩm có phạm vi nghiệp v�
 
 Điểm cần cải thiện quan trọng nhất là xử lý mật khẩu, đồng bộ tài liệu kiến trúc với mã nguồn và hoàn thiện việc xác minh CI/demo. Các nội dung chưa kiểm chứng qua ZIP được giữ ở trạng thái chưa xác minh, không kết luận là nhóm đã vi phạm.
 
-**Đánh giá chung:** Sản phẩm có mức độ hoàn thiện tốt trong phạm vi đồ án và có nền tảng kiểm thử rõ ràng; cần khắc phục các vấn đề ưu tiên cao trước khi xem là sẵn sàng triển khai với dữ liệu thật.
+**Đánh giá, nhận xét chung:** Sản phẩm có mức độ hoàn thiện tốt trong phạm vi đồ án và có nền tảng kiểm thử rõ ràng; cần khắc phục các vấn đề ưu tiên cao trước khi xem là sẵn sàng triển khai với dữ liệu thật.
 
 *Nhóm review: 173820_n43.*
